@@ -9,7 +9,7 @@ PKIjs runs in both the browser and on node.js. To get started with installing an
 # Architecture
 PKIjs is a collection of helper classes for interpreting, verifying, and otherwise using x.509 certificates. Each in the library is directly related to the RFC that describes it (a complete listing can be found [here](TODO). In the event that it's not immediately obvious what a class does, reading the RFC is a good place to start.
 
-Obviously the most important class in this library is the `Certificate` class, which implements a specific certificate. To get started with Certificates, read the [introduction to the Certificate class](TODO).
+Obviously the most important class in this library is the `Certificate` class, which implements a specific certificate. To get started with Certificates, read the [introduction to the Certificate class](https://github.com/apowers313/pkijs-docs-test/wiki/Certificate-Class-Intro).
 
 Due to the tight relationship between the classes and ASN.1, every class in the library has a common set of helper methods that enable moving back and forth between ANS.1. The methods that are common to every class are:
 
