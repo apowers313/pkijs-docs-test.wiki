@@ -1,5 +1,11 @@
 Public Key Infrastructure (PKI) is the basis of how identity and key management is performed on the web today. PKIjs is a pure JavaScript library implementing the formats that are used in PKI applications. It is built on WebCrypto ([Web Cryptography API](https://www.w3.org/TR/WebCryptoAPI/)) which provides all the cryptographic functions and [ASN1js](https://github.com/PeculiarVentures/ASN1.js) which provides all the [ASN.1](https://en.wikipedia.org/wiki/Abstract_Syntax_Notation_One) (BER, DER, etc.) encoding, decoding and data structures.
 
+# Getting Started
+PKIjs runs in both the browser and on node.js. To get started with installing and configuring PKIjs see one of the following:
+
+* Getting Started: browser (TODO)
+* [Getting Started: node.js](https://github.com/apowers313/pkijs-docs-test/wiki/Getting-Started:-node.js)
+
 # Architecture
 PKIjs is a collection of helper classes for interpreting, verifying, and otherwise using x.509 certificates. Each in the library is directly related to the RFC that describes it (a complete listing can be found [here](TODO). In the event that it's not immediately obvious what a class does, reading the RFC is a good place to start.
 
