@@ -6,10 +6,10 @@ PKIjs runs in both the browser and on node.js. To get started with installing an
 * Getting Started: browser (TODO)
 * [Getting Started: node.js](https://github.com/apowers313/pkijs-docs-test/wiki/Getting-Started:-node.js)
 
-# Architecture
-PKIjs is a collection of helper classes for interpreting, verifying, and otherwise using x.509 certificates. Each in the library is directly related to the RFC that describes it (a complete listing can be found [here](https://github.com/PeculiarVentures/PKI.js/blob/master/src/README.MD)). In the event that it's not immediately obvious what a class does, reading the RFC is a good place to start.
+# Library Overview
+PKIjs is a collection of helper classes for interpreting, verifying, and otherwise using x.509 certificates. Obviously the most important class in this library is the `Certificate` class, which implements a specific certificate. To get started with Certificates, read the [introduction to the Certificate class](https://github.com/apowers313/pkijs-docs-test/wiki/Certificate-Class-Intro).
 
-Obviously the most important class in this library is the `Certificate` class, which implements a specific certificate. To get started with Certificates, read the [introduction to the Certificate class](https://github.com/apowers313/pkijs-docs-test/wiki/Certificate-Class-Intro).
+There is much more to PKI than just certificates, and so there are many, many more classes than just `Certificate`, such as [CertificateRevocationList](https://apowers313.github.io/pkijs-docs-test/class/src/CertificateRevocationList.js~CertificateRevocationList.html), [CertificateChainValidationEngine](https://apowers313.github.io/pkijs-docs-test/class/src/CertificateChainValidationEngine.js~CertificateChainValidationEngine.html), and (TODO: what are the most used classes?). Each class in the library is directly related to the RFC that describes it (a complete listing can be found [here](https://github.com/PeculiarVentures/PKI.js/blob/master/src/README.MD)). In the event that it's not immediately obvious what a class does, reading the RFC is a good place to start.
 
 Due to the tight relationship between the classes and ASN.1, every class in the library has a common set of helper methods that enable moving back and forth between ANS.1. The methods that are common to every class are:
 
