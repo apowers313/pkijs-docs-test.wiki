@@ -1,0 +1,16 @@
+Public Key Infrastructure (PKI) is the basis of how identity and key management is performed on the web today. PKIjs is a pure JavaScript library implementing the formats that are used in PKI applications. It is built on WebCrypto ([Web Cryptography API](https://www.w3.org/TR/WebCryptoAPI/)) which provides all the cryptographic functions and [ASN1js](https://github.com/PeculiarVentures/ASN1.js) which provides all the [ASN.1](https://en.wikipedia.org/wiki/Abstract_Syntax_Notation_One) (BER, DER, etc.) encoding, decoding and data structures.
+
+# Architecture
+PKIjs is a collection of helper classes for interpreting, verifying, and otherwise using x.509 certificates. Each in the library is directly related to the RFC that describes it (a complete listing can be found [here](TODO). In the event that it's not immediately obvious what a class does, reading the RFC is a good place to start.
+
+Obviously the most important class in this library is the `Certificate` class, which implements a specific certificate. To get started with Certificates, read the [introduction to the Certificate class](TODO).
+
+Due to the tight relationship between the classes and ASN.1, every class in the library has a common set of helper methods that enable moving back and forth between ANS.1. The methods that are common to every class are:
+
+* `defaultValues` - Defines the defaultValues for the class and is used internally at construction time to set the default values. If you are wondering about the default values for a specific class, this is a good place to start.
+* `schema` - Defines the ASN.1 schema that is used for the class. Not typically used outside the class.
+* `fromSchema`
+* `toSchema`
+* `toJSON` - Converts the class to a JSON object (?)
+
+
